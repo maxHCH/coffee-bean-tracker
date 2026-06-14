@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Mobile-first base. Customise the theme with @theme {} as needed. */
+:root {
+  color-scheme: light dark;
+}
